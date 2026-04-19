@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "ticker": "AAPL",
+    "period": "5y",
+    "test_size": 0.2,
+    "train_start": "2021-06-28",
+    "train_end": "2025-04-30",
+    "test_start": "2025-05-01",
+    "test_end": "2026-04-17",
+    "observations": 1207
+  },
+  "metrics": {
+    "accuracy": 0.5041322314049587,
+    "confusion_matrix": [
+      [
+        2,
+        115
+      ],
+      [
+        5,
+        120
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n           0      0.286     0.017     0.032       117\n           1      0.511     0.960     0.667       125\n\n    accuracy                          0.504       242\n   macro avg      0.398     0.489     0.349       242\nweighted avg      0.402     0.504     0.360       242\n"
+  },
+  "backtest": {
+    "strategy_total_return": 0.1934066153325933,
+    "buy_and_hold_total_return": 0.272303484478186,
+    "days_in_market": 234,
+    "test_observations": 241
+  }
+}
