@@ -33,7 +33,7 @@ def build_results_frame(
 
 
 def interpret_accuracy(accuracy: float) -> str:
-    """Provide a short interview-friendly interpretation."""
+    """Return a short plain-language reading of the accuracy score."""
     if accuracy >= 0.60:
         return "The model shows some directional signal above a naive coin-flip baseline, though it is still far from production-ready."
     if accuracy >= 0.52:
